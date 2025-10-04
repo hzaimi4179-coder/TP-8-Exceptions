@@ -1,0 +1,23 @@
+package exercice1;
+
+public class Calculator  {
+
+    public double add(double a, double b) {
+        return a + b;
+    }
+
+    public double sub(double a, double b) {
+        return a - b;
+    }
+
+    public double mul(double a, double b) {
+        return a * b;
+    }
+
+    public double div(double a, double b) throws CalculatorException {
+        if (b == 0) {
+            throw new CalculatorException("La division par zéro impossible");
+        }
+        return a / b;
+    }
+}
